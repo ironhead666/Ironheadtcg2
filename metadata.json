@@ -1,0 +1,6 @@
+{
+  "name": "POKEMON TCG STORE",
+  "description": "Online store for Pokémon Trading Card Game singles, sealed booster products, accessories, bank transfer verification, QRIS checkout, and collector inventory management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
